@@ -5,16 +5,13 @@
   * Commit messages should be in **present** tense. **Never commit with garbage/joke messages.**
   * Commit messages should document any additional features found in that commit.
 
-Good:
+
 ```
-Add login buttons to navbar
+// GOOD
+  "Add login buttons to navbar"
+// BAD
+  "FINAL COMMIT NA PLSSSSS"
+  "Fixed bug"
+  "something"
 ```
 
-Bad:
-```
-FINAL COMMIT NA PLSSSSS
-```
-or
-```
-Fixed bug
-```
