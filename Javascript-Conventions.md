@@ -480,4 +480,5 @@
         // If lodash is available, use its full potential
     ```
 #####Disclaimer: 
-[Some conventions taken from here](https://github.com/anyTV/JS-conventions)
+  * [Some conventions taken from here](https://github.com/anyTV/JS-conventions)
+  * Other conventions were copy pasted from other sources with slight modifications
