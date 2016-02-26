@@ -69,12 +69,16 @@
     ```
 
     B. Assignments, Declarations, Functions ( Named, Expression, Constructor )
-
+    * Avoid single character variable names except for variable loops (i, j).
+    * Variable names should be short and concise.
+    * Variables should start with small caps, except for constants and collections.
+    * Constants must be ALL CAPS.
     ```javascript
     /*
         Use only one `var` per function
         Variable declaration should always the first statement
         It's like listing ingredients before you cook
+
     */
     // Bad
     function foo () {
@@ -139,7 +143,25 @@
     };
     ```
 
-    C. Consistency Always Win
+    C. Magic numbers
+
+    Never have [magic numbers](https://en.wikipedia.org/wiki/Magic_number_(programming)).
+
+    ```javascript
+    // good
+    var numberOfMonkeys = 12;
+
+    for(var i = 0; i < numberOfMonkeys; i++) {
+        monkeys[i].feed();
+    }
+
+    // no
+    for(var i = 0; i < 12; i++) { // what is 12??
+        monkeys[i].feed();
+    }
+    ```
+
+    D. Consistency Always Win
 
     ```javascript
     /*
@@ -195,7 +217,7 @@
     var foo = 1 + (1 * 2);
     ```
 
-    D. Quotes
+    E. Quotes
 
     ```javascript
     /*
@@ -204,7 +226,7 @@
     var foo = 'string';
     ```
 
-    E. End of Lines and End of File
+    F. End of Lines and End of File
 
     ```javascript
     // Always trim trailing spaces
@@ -215,7 +237,7 @@
     // Put an empty line before end of file
     ```
 
-    F. Forming and accessing objects and arrays
+    G. Forming and accessing objects and arrays
 
     ```javascript
     /*
@@ -287,7 +309,7 @@
     var array = ['something'];
     ```
 
-    G. Ternary operators
+    H. Ternary operators
 
     ```javascript
 
