@@ -151,12 +151,12 @@
     // good
     var numberOfMonkeys = 12;
 
-    for(var i = 0; i < numberOfMonkeys; i++) {
+    for (var i = 0; i < numberOfMonkeys; i++) {
         monkeys[i].feed();
     }
 
-    // no
-    for(var i = 0; i < 12; i++) { // what is 12??
+    // bad
+    for (var i = 0; i < 12; i++) { // what is 12??
         monkeys[i].feed();
     }
     ```
@@ -413,7 +413,7 @@
     */
     var thisIsCamelCase;
     var randomObject = {
-        'click me': randomValue;
+        'click #submitButton': randomValue
     };
     ```
 
